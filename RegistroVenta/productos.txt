@@ -1,0 +1,1 @@
+venta{fecha=20-04-2026, producto=azucar, cantidad=2, total=2}

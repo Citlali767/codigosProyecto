@@ -1,0 +1,10 @@
+dedfe,sal,2,2
+dedfe,sal,2,2
+MSNWUR,canela,56,23
+MSNWUR,canela,56,23
+MSNWUR,canela,56,23
+MSNWUR,canela,56,23
+MSWI,Balon,56,25
+MSWI,Balon,56,25
+sfdf,Pimienta,5,100
+5644,Chile,5,78

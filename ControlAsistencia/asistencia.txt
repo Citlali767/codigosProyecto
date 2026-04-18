@@ -1,0 +1,4 @@
+Citla,15-04-2026,No asistio
+Javi,12-02-2026,Asistio
+Jesus,15-04-2026,No asistio
+,,Asistio
